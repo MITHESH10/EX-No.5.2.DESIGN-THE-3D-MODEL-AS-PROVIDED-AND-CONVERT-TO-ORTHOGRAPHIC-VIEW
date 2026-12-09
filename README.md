@@ -38,7 +38,8 @@ To create orthographic view of given 3D model
 11.	Apply the required appearance or material using the Appearance tool.
 12.	Save the completed 3D model using Ctrl + S.
 13.	Select drawing 
-OUTPUT
+
+## OUTPUT:
 
  <img width="743" height="582" alt="image" src="https://github.com/user-attachments/assets/1c7096ac-7a05-45c4-bfcc-cb220d43a94a" />
 
