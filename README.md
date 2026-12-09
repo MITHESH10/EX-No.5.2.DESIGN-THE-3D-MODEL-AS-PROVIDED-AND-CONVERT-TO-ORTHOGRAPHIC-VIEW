@@ -39,13 +39,13 @@ To create orthographic view of given 3D model
 12.	Save the completed 3D model using Ctrl + S.
 13.	Select drawing 
 OUTPUT
+
  <img width="743" height="582" alt="image" src="https://github.com/user-attachments/assets/1c7096ac-7a05-45c4-bfcc-cb220d43a94a" />
 
-RESULT
-Thus, the 3D model of the table was successfully designed using Autodesk Fusion 360 by applying sketching, extrusion and other modelling commands.
 
+<img width="999" height="712" alt="Screenshot 2026-12-10 035551" src="https://github.com/user-attachments/assets/10b81980-a238-4900-802a-e9e89f8943b5" />
 
 
 
 ## RESULT:
-Thus, the given 3D model is converted into orthographic view.
+Thus, the 3D model of the table was successfully designed using Autodesk Fusion 360 by applying sketching, extrusion and other modelling commands.
